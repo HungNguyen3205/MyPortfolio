@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+:root {
+  background-color: #050505;
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+#root {
+  width: 100%;
+}
